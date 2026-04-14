@@ -1,0 +1,12 @@
+Tạo service fetch giá vàng quốc tế
+Tao muốn m code một ứng dụng Flutter tên Gold Price Tracker (theo dõi giá vàng).
+1) Mục tiêu app
+App hiển thị:
+Giá vàng hiện tại
+Biến động tăng/giảm so với hôm qua
+Lịch sử giá vàng theo từng ngày
+Biểu đồ giá vàng theo thời gian
+Cho phép lưu dữ liệu giá vàng mỗi ngày vào local storage để xem lại.
+
+cấu trúc project dựa vào skill  /Users/hungtv/.agents/workflows/flutter_architecture.md
+

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter pub:*)",
+      "Bash(flutter analyze:*)",
+      "Bash(dart fix:*)",
+      "Bash(flutter fix:*)",
+      "Bash(curl -s \"https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=1d&range=5d\" -H \"User-Agent: Mozilla/5.0\" | python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); m=d['chart']['result'][0]['meta']; print\\('regularMarketPrice:', m.get\\('regularMarketPrice'\\)\\); print\\('previousClose:', m.get\\('previousClose'\\)\\); print\\('chartPreviousClose:', m.get\\('chartPreviousClose'\\)\\); print\\('---timestamps count:', len\\(d['chart']['result'][0].get\\('timestamp',[]\\)\\)\\); print\\('---closes:', d['chart']['result'][0]['indicators']['quote'][0]['close']\\)\")"
+    ]
+  }
+}
